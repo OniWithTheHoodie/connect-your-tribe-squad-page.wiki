@@ -395,7 +395,7 @@ app.listen(app.get('port'), function () {
 
 
 <details>
-<summary>📅Eerste code 29-2-2024 </summary>
+<summary>📅nieuwe code van het 2de ontwerp 29-2-2024 </summary>
 
 **Index.ejs**
 
@@ -452,6 +452,83 @@ app.listen(app.get('port'), function () {
 </section>
 
 
+```
+
+**styles.css**
+
+```css
+
+/* test */
+    * {
+        margin: 0;
+        padding: 0;
+      }
+      
+      body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #000; 
+        gap: 1.5em;
+      }
+
+      .container {
+        display: flex;
+        border: solid red 0.15em;
+        width: 50%;
+        height: 100%;
+        padding: 1em;
+      }
+
+      .row {
+        display: inline-flex;
+        flex-wrap: wrap;
+      }
+      
+      .row:nth-child(even){
+        margin-left: 0.2em;
+      }
+      
+      .hexagon {
+        width: 8em;
+        height: 8em;
+        margin: 0.2em;
+        background-color: #111;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        background: red;  
+      }
+
+      .hexagon img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+      
+      p{
+        color: white;
+      }
+
+      .hexagon:empty {
+        display: none;
+      }
+
+      h2 {
+        color: white;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+      }
+
+      textarea {
+        width: 100%;
+        height: 8em;
+        padding: 0.5em;
+      }
 ```
 
 </details>
