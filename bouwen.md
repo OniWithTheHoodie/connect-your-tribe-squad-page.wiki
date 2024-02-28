@@ -392,3 +392,14 @@ app.listen(app.get('port'), function () {
 ```
 
 </details>
+
+
+<details>
+<summary>📅Eerste code 29-2-2024 </summary>
+
+````html
+
+
+```
+
+</details>
