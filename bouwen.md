@@ -531,4 +531,20 @@ app.listen(app.get('port'), function () {
       }
 ```
 
+```js
+
+// Maak een GET route voor de index
+app.get('/', function (request, response) {
+  // Haal alle personen uit de FDND API opm
+  fetchJson('https://fdnd.directus.app/items/person').then((apiData) => {
+    // test om te kijken of data werkelijk wordt opgehaald
+    console.log(apiData)
+    // Render index.ejs uit de views map en geef uit FDND API opgehaalde data mee
+    response.render('index', apiData)
+
+
+  })
+})
+
+```
 </details>
