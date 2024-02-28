@@ -1,3 +1,6 @@
+<details>
+<summary>📅Eerste code 15-2-2024 </summary>
+
 ```html
 
 <%- include('./partials/head') %>
@@ -387,3 +390,5 @@ app.listen(app.get('port'), function () {
 
 
 ```
+
+</details>
