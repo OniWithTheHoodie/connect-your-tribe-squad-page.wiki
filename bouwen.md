@@ -397,7 +397,59 @@ app.listen(app.get('port'), function () {
 <details>
 <summary>📅Eerste code 29-2-2024 </summary>
 
+**Index.ejs**
+
 ````html
+<%- include('./partials/head') %>
+
+<form action="/" method="GET">
+    <label for="squad">Choose a squad:</label>
+    <select name="squad" id="squad">
+      <option value="squadD">D</option>
+      <option value="squadE">E</option>
+      <option value="squadF">F</option>
+    </select>
+  </form>
+
+  
+<div class="container">
+    <div class="row">
+        <!-- de data die gehaald wordt uit derictus word in een for each loop geplaats
+        met een variable "person" en vervolgens zeg ik als en er een data is ingevoerd in de avatar van directus
+        maak dan een nieuwe hexagon aan -->
+        <% data.forEach(person => { %> 
+            <% if (person.avatar) { %>
+            <div class="hexagon">
+                <img src="<%= person.avatar %>" alt="">
+            </div>
+            <% } %>
+        <% }) %>
+        <div class="hexagon">
+            <p>link</p>
+        </div> 
+    </div>
+</div>
+
+<section lang="nl">
+<h2>Laat een bericht achter</h2>
+<form method="POST" action="/">
+    <label>
+        Plaats een bericht:
+        <textarea required name="bericht"></textarea>
+    </label>
+    <button type="submit">Verstuur bericht</button>
+</form>
+
+<h2>Geplaatste berichten</h2>
+<ol>
+    <!-- het is hier de bedoeling dat messages in een for each loop geplaats wordt
+    en het berichten blijf plaatsen de berichten is in server.js in lege array geplaats genaamd messages die data bericht
+    word dat in een nieuwe variable gezet genaamd message en wordt dan getoond in list -->
+    <% messages.forEach(message => { %>
+        <li><%= message %></li>
+      <% }) %>
+</ol>
+</section>
 
 
 ```
